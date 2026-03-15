@@ -65,3 +65,7 @@ src/
   App.jsx            ← Root component
   App.css            ← All styles
 ```
+## 👨‍💻 Author
+
+*Om Darade*
+- GitHub: [@om-darade03](https://github.com/om-darade03)
